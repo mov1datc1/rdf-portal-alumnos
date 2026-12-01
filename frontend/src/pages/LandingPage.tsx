@@ -1362,6 +1362,7 @@ export function LandingPage() {
                 <video
                   ref={classVideoRef}
                   src="/videos/clase_real_prueba.mp4"
+                  poster="/imagenes-lp/clase_real_poster.webp"
                   className="lrd-live-class-video-element"
                   playsInline
                   controls={isPlayingClassVideo}
@@ -1370,6 +1371,17 @@ export function LandingPage() {
                   onEnded={() => setIsPlayingClassVideo(false)}
                   preload="metadata"
                 />
+
+                {/* Imagen de portada garantizada en iOS Safari / móvil antes de reproducir */}
+                {!isPlayingClassVideo && (
+                  <img
+                    src="/imagenes-lp/clase_real_poster.webp"
+                    alt="Vista previa de una clase real en vivo de Les Rois du Français"
+                    className="lrd-live-video-poster-img"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                )}
 
                 {/* Overlay Interactivo con badge único CLASE REAL y botón de reproducción */}
                 {!isPlayingClassVideo && (
@@ -1516,6 +1528,7 @@ export function LandingPage() {
       {/* SECCIÓN 2: TODOS LOS NIVELES - REDISEÑO VISUAL LIMPIO Y ELEGANTE */}
       <section className="lrd-section-levels-grid" id="cursos">
         <div className="lrd-container lrd-levels-relative-container">
+          <div className="lrd-levels-blue-shell">
           {/* Header de la sección */}
           <div className="lrd-levels-header-stepper">
             <div className="lrd-levels-headline-wrap">
@@ -1542,7 +1555,10 @@ export function LandingPage() {
                 <div className="lrd-card-header-clean">
                   <div
                     className={`lrd-card-badge-box ${lvl.code === 'B2-C1' ? 'is-code-b2c1' : ''}`}
-                    style={{ backgroundColor: lvl.badgeBg }}
+                    style={{
+                      backgroundColor: lvl.badgeBg === '#001844' ? '#FFFFFF' : lvl.badgeBg,
+                      color: lvl.badgeBg === '#001844' ? '#001844' : '#FFFFFF'
+                    }}
                   >
                     <span className={`lrd-card-badge-code ${lvl.code === 'B2-C1' ? 'is-code-b2c1-text' : ''}`}>
                       {lvl.code}
@@ -1599,6 +1615,7 @@ export function LandingPage() {
                 <span>Evaluación final</span>
               </div>
             </div>
+          </div>
           </div>
         </div>
       </section>

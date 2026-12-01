@@ -2,6 +2,13 @@
 
 Todos los cambios notables realizados en el proyecto se documentan en este archivo.
 
+## [2026-12-01] - Portada de Video Móvil, Recuadros Azules en Portal y Niveles, y Centrado Móvil v3.5.28
+- **Portada de Video en Clase en Vivo (`#clase-en-vivo`):** Agregada imagen de portada real (`clase_real_poster.webp`) en el reproductor para eliminar la pantalla oscura vacía en iOS Safari / móvil antes de reproducir.
+- **Estructura Azul en Portal del Alumno (`#portal-alumno`):** Enmarcado todo el bloque en un recuadro Azul Marino Royal (`#001844 → #092B6B`) con borde dorado sutil y tarjetas estructuradas para los 3 beneficios.
+- **Niveles en Recuadros Azules y Encabezado Centrado (`#cursos`):** Centrado el badge *«TODOS LOS NIVELES»*, el título *«DEL “¿QUÉ DIJO?” AL “JE PARLE FRANÇAIS”»* y subtítulo en móvil y escritorio, y estilizados los 7 recuadros individuales de nivel en Azul Marino Royal con textos blancos y acentos dorados.
+
+---
+
 ## [2026-11-21] - Ajustes Finales de Cliente en Landing Page (MRAF®, Niveles en Francés y Precios) v3.5.27
 - **MRAF® con Marca Registrada:** Unificadas todas las menciones visibles con el símbolo `®` (`MÉTODO MRAF®`, `MÉTODO PROPIO MRAF®`).
 - **Niveles en Francés (`#cursos`):** Actualizadas las 7 tarjetas de nivel a `BASIQUE 1`, `BASIQUE 2`, `INTERMÉDIAIRE 1`, `INTERMÉDIAIRE 2`, `AVANCÉ 1`, `AVANCÉ 2` y `PERFECTIONNEMENT` (además de navbar y testimonios).

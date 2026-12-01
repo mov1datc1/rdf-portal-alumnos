@@ -5,6 +5,20 @@ Todos los cambios notables de la **Landing Page** de *Les Rois du Français* ser
 El formato está basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/),
 y se adhiere al [Versionado Semántico](https://semver.org/lang/es/).
 
+## [3.5.28] — 2026-12-01
+
+### Portada de Video Móvil (iOS Safari), Recuadros Azul Marino en Portal y Niveles, y Centrado Móvil
+- **1. Portada Real en Video de *«Así se vive una clase en vivo»* (`#clase-en-vivo`):**
+  - Generada imagen de portada optimizada (`/imagenes-lp/clase_real_poster.webp`) extraída del video de clase real.
+  - Integrado `poster` y capa de imagen previa (`.lrd-live-video-poster-img`) detrás del overlay *«Mira una clase real»*, eliminando el recuadro azul oscuro vacío en iOS Safari y navegadores móviles.
+- **2. Estructura Azul Marino Royal en *«Tu francés, todo en un solo lugar»* (`#portal-alumno`):**
+  - Enmarcado el bloque del Portal del Alumno en un recuadro Azul Marino Royal (`#001844 → #092B6B`) con borde dorado sutil (`#D59B28`), tipografía blanca/dorada de alto contraste y los 3 beneficios organizados en cajas estructuradas dentro del recuadro.
+- **3. Centrado de Encabezado y Recuadros Azules en *«Todos los niveles»* (`#cursos`):**
+  - Corregida la alineación heredada para centrar al 100% el badge *«TODOS LOS NIVELES»*, el titular *«DEL “¿QUÉ DIJO?” AL “JE PARLE FRANÇAIS”»* y el subtítulo tanto en móvil como en escritorio.
+  - Transformados los 7 recuadros individuales de nivel (`A1` a `B2-C1`) a tarjetas Azul Marino Royal (`#001844 → #092B6B`) con borde dorado sutil, textos blancos, frases/checks dorados y badges de alto contraste sobre fondo blanco limpio.
+
+---
+
 ## [3.5.27] — 2026-11-21
 
 ### Ajustes Finales de Cliente: MRAF®, Niveles en Francés, Precios y Certificación
